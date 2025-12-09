@@ -12,10 +12,13 @@ end, { desc = "Move to file window" })
 
 --barbar.nvimの設定
 --次のタブ
-vim.keymap.set("n", "<Tab>", "<Cmd>BufferNext<CR>", {desc = "Next buffer"})
+vim.keymap.set("n", "<Tab>", "<Cmd>BufferNext<CR>", { desc = "Next buffer" })
 
 --前のタブ
-vim.keymap.set("n", "<S-Tab>", "<Cmd>BufferPrevious<CR>", {desc = "Previous buffer"})
+vim.keymap.set("n", "<S-Tab>", "<Cmd>BufferPrevious<CR>", { desc = "Previous buffer" })
 
 --タブを閉じる
-vim.keymap.set("n", "<leader>x", "<Cmd>BufferClose<CR>", {desc = "Close buffer"})
+vim.keymap.set("n", "<leader>x", "<Cmd>BufferClose<CR>", { desc = "Close buffer" })
+
+--インサートモードからノーマルモードへ戻る
+vim.keymap.set("i", "jj", "<Esc>", { desc = "Exit insert mode" })
